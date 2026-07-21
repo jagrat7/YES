@@ -1,0 +1,15 @@
+{
+  "title": "YES",
+  "description": "Hackathon app that gamifies stepping out of your comfort zone with tiered challenges.",
+  "tags": [
+    "TypeScript",
+    "Next.js"
+  ],
+  "order": 7,
+  "image": "public/s1.gif",
+  "images": [
+    "public/s1.gif",
+    "public/s2.gif",
+    "public/s3.gif"
+  ]
+}
