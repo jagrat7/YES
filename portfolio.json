@@ -11,5 +11,6 @@
     "public/s1.gif",
     "public/s2.gif",
     "public/s3.gif"
-  ]
+  ],
+  "type": "web"
 }
